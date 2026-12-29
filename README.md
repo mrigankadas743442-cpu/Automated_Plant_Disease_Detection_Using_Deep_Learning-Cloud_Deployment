@@ -1,11 +1,17 @@
+
 # 🌿 Plant Disease Detection
+
 ### Deep Learning-Based Plant Disease Classification Using CNN and ResNet50
 
-**Python** · **TensorFlow** · **Keras** · **ResNet50** · **Streamlit** · **Computer Vision**
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2.18.0-orange?logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-Deep_Learning-red?logo=keras&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Community_Cloud-FF4B4B?logo=streamlit&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Deployed-brightgreen)
 
-## 🚀 Launch Live Application
+### 🚀 [Launch Live Application](https://automated-plantdisease-detection743442.streamlit.app/)
 
-**Live Demo:** https://automated-plantdisease-detection743442.streamlit.app/
 
 ---
 
