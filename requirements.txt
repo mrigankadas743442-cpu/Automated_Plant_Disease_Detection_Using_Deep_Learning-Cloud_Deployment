@@ -3,7 +3,7 @@ streamlit
 tensorflow==2.18.0
 numpy==1.26.4
 pandas
-pyarrow==19.0.1
+pyarrow
 pillow
 matplotlib
 opencv-python-headless
