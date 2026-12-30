@@ -64,9 +64,9 @@ The following results are based on the recorded evaluation of the held-out test 
 | Evaluation Metric | Custom CNN | ResNet50 |
 |---|---:|---:|
 | Test Accuracy | 70.25% | **94.61%** |
-| Weighted Precision | — | 94.82% |
-| Weighted Recall | — | 94.61% |
-| Weighted F1-Score | — | 94.65% |
+| Weighted Precision | 0.9217 | 94.82% |
+| Weighted Recall | 73.00% | 94.61% |
+| Weighted F1-Score | 70.00% | 94.65% |
 | Test Loss | 0.9217 | 0.1876 |
 
 **Selected Primary Model: ResNet50**
